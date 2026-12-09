@@ -14,7 +14,7 @@
 FROM docker.io/oven/bun:1.4.5-debian@sha256:3dddea58e1f8f2240eca906b023fedb944f9a8352515a35309fd0c879fe00aaa AS bun
 
 # 26-trixie-slim. Node comes from this image, Bun is copied in from the stage above.
-FROM docker.io/library/node@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc AS builder
+FROM docker.io/library/node@sha256:7cac8c49096be811e6fd4b965ace0998580f863837b09ad882cc236c461ac48a AS builder
 COPY --from=bun /usr/local/bin/bun /usr/local/bin/bun
 
 WORKDIR /build
