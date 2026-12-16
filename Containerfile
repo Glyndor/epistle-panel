@@ -42,7 +42,7 @@ RUN bun run build
 # nodejs26-debian13:latest, no shell; the user is set below, to 65532:65532. To inspect the tag:
 #   podman manifest inspect gcr.io/distroless/nodejs26-debian13:latest
 # Bump the digest deliberately.
-FROM gcr.io/distroless/nodejs26-debian13@sha256:b462e87a3db156aea160dd8a5306b85d02c3061ca0e3194fe0af81282a830ab0
+FROM gcr.io/distroless/nodejs26-debian13@sha256:a307edfda334371b461bf80568737212ebe54ce19db8d52a258b97b89d9350ed
 
 # OCI labels. `--label=...` on the `podman build` command line overrides them,
 # so a release job can stamp the actual git revision without editing this file.
