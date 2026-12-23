@@ -11,7 +11,7 @@
 # the Bun release; scripts/consistency/check-bun-version.sh compares it with the
 # workflows, so a tag that moves without them is caught. The project builds
 # with Bun but `next build` runs under Node, so the builder carries both.
-FROM docker.io/oven/bun:1.4.5-debian@sha256:3dddea58e1f8f2240eca906b023fedb944f9a8352515a35309fd0c879fe00aaa AS bun
+FROM docker.io/oven/bun:1.5.0-debian@sha256:5093ee12bc622d7a9bff71ead39a6f248e68d4161646ed6a208daa9464464709 AS bun
 
 # 26-trixie-slim. Node comes from this image, Bun is copied in from the stage above.
 FROM docker.io/library/node@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc AS builder
